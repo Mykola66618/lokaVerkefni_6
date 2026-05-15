@@ -1,93 +1,7 @@
+
 /* =========================
    PHONE
 ========================= */
-@media (max-width: 768px) {
-
-    /* HEADER MENU */
-    nav ul {
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-    }
-
-    /* MAIN GRID */
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    /* BEST MENU */
-    .Best {
-        grid-template-columns: 3fr;
-    }
-
-    /* FOOTER */
-    .grid3 {
-        grid-template-columns: 1fr;
-    }
-
-    /* TABLE */
-    table {
-        font-size: 14px;
-    }
-
-    thead th,
-    tbody td,
-    tfoot th {
-        padding: 12px;
-    }
-
-    /* FORM */
-    .rezirvacion fieldset {
-        width: 100%;
-    }
-
-    /* IMAGES */
-    .card img {
-        height: 250px;
-    }
-
-    /* TITLES */
-    h1 {
-        font-size: 28px;
-    }
-
-    /* MAP */
-    iframe {
-        height: 250px;
-    }
-}
-
-/* =========================
-   TABLET
-========================= */
-@media (min-width: 769px) and (max-width: 1024px) {
-
-    /* MAIN */
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    /* BEST */
-    .Best {
-        grid-template-columns: repeat(1, 1fr);
-    }
-
-    /* FOOTER */
-    .grid3 {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    /* IMAGES */
-    .card img {
-        height: 350px;
-    }
-
-    /* FORM */
-    .rezirvacion fieldset {
-        width: 80%;
-    }
-}
-
 
 body {
     font-family: "Grenze Gotisch", serif;
@@ -703,15 +617,6 @@ footer h1 {
 }
 
 /* ================= MOBILE ONLY ================= */
-@media (max-width: 900px) {
-    #burgerBtn {
-        display: block;
-    }
-
-    nav.menu {
-        display: none;
-    }
-}
 
 /* ================= DARK MODE MENU ================= */
 [data-theme="dark"] .mobile-menu {
@@ -986,3 +891,77 @@ th {
 .prev:hover, .next:hover {
     background: rgba(0,0,0,0.8);
 }
+
+
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Best {
+        grid-template-columns: 1fr;
+    }
+
+    .grid3 {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    iframe {
+        height: 220px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    #burgerBtn {
+        display: block;
+    }
+
+    nav.menu {
+        display: none;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .Best {
+        grid-template-columns: 1fr;
+    }
+
+    .grid3 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    iframe {
+        height: 280px;
+    }
+
+    .card img {
+        height: 300px;
+    }
+}
+

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/pico.jade.css">
+    <link rel="stylesheet" href="css/styles.min.css">
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body >
+<header>
+    <div class="hero">
+
+        <!-- BURGER -->
+        <button id="burgerBtn">☰</button>
+
+        <div class="navigacija">
+            <picture>
+                <img src="photo/ingo_front3.jpg" alt="mynd">
+            </picture>
+
+            <div class="kvikun">
+                <span><h2>bara i gad afsláttur a 50% • bara i gad afsláttur a 50% • bara i gad afsláttur a 50%</h2></span>
+            </div>
+        </div>
+
+        <!-- DESKTOP NAV -->
+        <nav class="menu">                
+            <ul>
+                <li class="logo">
+                    <img src="logo/pub.svg" alt="mynd">
+                </li>
+
+                <li><a href="#About Us">About Us</a></li>
+                <li><a href="#Interesting">Interesting</a></li>
+                <li><a href="#Quick">The Best</a></li>
+                <li><a href="#KK">Contacts</a></li>
+
+                <li><button class="openModal">Login</button></li>
+                <li><button id="themeToggle">🌙</button></li>
+            </ul>   
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="mobile-menu">
+
+            <span class="close-menu">&times;</span>
+
+            <a href="#About Us">About Us</a>
+            <a href="#Interesting">Interesting</a>
+            <a href="#Quick">The Best</a>
+            <a href="#KK">Contacts</a>
+
+            <button class="openModal">Login</button>
+            <button id="themeToggle">🌙</button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- MODAL -->
+<div id="loginModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h1>Login</h1>
+
+        <input type="email" placeholder="Email">
+
+        <input type="password" placeholder="Password">
+
+        <button class="login-btn">Sign In</button>
+
+    </div>
+
+</div>
+
+
+</div>
+    <!--ГЛАВНЫЙ КОНТЕНТ ПО БАРУ -->
+<main class="grid">
+        <div>
+            <h1 id="Interesting">Interesting</h1>
+            <p>This is an interesting Viking bar & restaurant inspired by the spirit of the North and ancient Viking culture.
+
+                A place where fire, wood, and stone create a warm and powerful atmosphere. Here you can enjoy delicious food, strong drinks, and a unique Nordic experience that feels both cozy and wild at the same time.
+
+                It is not just about eating or drinking — it is about the feeling, the mood, and the story behind every detail.
+
+                Step inside and experience the Viking spirit for yourself.
+
+                
+                </p>
+            <div class="slider">
+
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+
+                <img id="slide" src="photo/d178a0ed-b97e-474c-9243-f9e0ec31d617.webp" alt="Vibe">
+
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+            </div>
+        </div>
+        
+        <div id="Quick", class="Best">
+
+            <div class="card">
+                <img src="photo/ingolfsskali-viking-restaurant-13-1024x683.jpg" alt="mynd">
+                <h1>The Best Wine</h1>
+                <p>"Best wine I’ve tasted in Iceland. Smooth, rich, and perfectly served. 10/10 experience."</p>
+            </div>
+
+            <div class="card">
+                <img src="photo/BIC1438_by_bicnick.jpg" alt="mynd">
+                <h1>The best Alcohol Drink</h1>
+                <p>"Incredible beer! Cold, fresh, and full of flavor. Feels like real Viking tradition."</p>
+            </div>
+
+            <div class="card">
+                <img src="photo/soup.jpg" alt="mynd">
+                <h1>The best Soup</h1>
+                <p>"Warm, hearty soup. Perfect after a cold day in Iceland. Tastes like home."</p>
+            </div>
+
+            <div class="card">
+                <img src="photo/stek612x612.jpg" alt="mynd">
+                <h1>The best Hot Meal</h1>
+                <p>"Juicy and perfectly cooked meat. One of the best meals I’ve ever had."</p>
+            </div>
+
+            <div class="card">
+                <img src="photo/icelandfood.jpg" alt="mynd">
+                <h1>The best Icelandic food</h1>
+                <p>"Authentic Icelandic flavors. Simple, fresh, and unforgettable."</p>
+            </div>
+
+            <div class="card">
+                <img src="photo/skyr-bowl-with-granola-.jpg" alt="mynd">
+                <h1>The best Dessert</h1>
+                <p>"The skyr dessert was amazing — light, creamy, and perfectly sweet."</p>
+            </div>
+
+        </div>
+        
+        <div>
+            <h1 id="About Us">About Us</h1>
+            <p>Welcome to Viking Bar & Restaurant — a place where the spirit of the North comes alive.</p>
+                <p>Our restaurant is inspired by Viking culture, the wild beauty of Icelandic nature, and the warm atmosphere of traditional Scandinavian halls.</p>
+
+                <p>We created a cozy space where people can relax, enjoy delicious food, handcrafted drinks, and a unique Nordic atmosphere. The interior combines natural wood, stone, warm lighting, and Viking-inspired details to create the feeling of an authentic northern gathering hall.</p>
+
+                <p>Our menu features juicy grilled meats, fresh seafood, burgers, traditional snacks, and signature drinks prepared with care and passion.</p>
+
+                <p>Viking Bar & Restaurant is more than just a place to eat.</p>
+                <p>It is a place for friends, stories, music, and unforgettable moments in true Viking style.</p>
+        </div>
+</main>
+    <!--сайд бар--> 
+<div class="schedule">
+
+    <h1>Weekend Events</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Bar Events</th>
+                <th>Restaurant Events</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>15.05.2026 Friday</td>
+                <td>Rock Concert</td>
+                <td>Latin Dance Night</td>
+            </tr>
+
+            <tr>
+                <td>16.05.2026 Saturday</td>
+                <td>DJ Viking Party</td>
+                <td>Live Jazz Dinner</td>
+            </tr>
+
+            <tr>
+                <td>22.05.2026 Friday</td>
+                <td>Beer Festival</td>
+                <td>Acoustic Evening</td>
+            </tr>
+
+            <tr>
+                <td>23.05.2026 Saturday</td>
+                <td>Metal Night</td>
+                <td>Wine & Piano Night</td>
+            </tr>
+
+            <tr>
+                <td>29.05.2026 Friday</td>
+                <td>Rock & Fire Show</td>
+                <td>Nordic Food Evening</td>
+            </tr>
+
+            <tr>
+                <td>30.05.2026 Saturday</td>
+                <td>Retro Party 80s</td>
+                <td>Couple Dance Night</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>
+
+<div class="rezirvacion">
+    <fieldset>
+            <select required>
+                <option selected disabled>where do you want to make a reservation</option>
+                <option>Bar</option>
+                <option>Restoran</option>
+            </select>
+            <section>
+                <input type="text" name="name" placeholder="Name">
+                <input type="text" name="lastname" placeholder="Lastname">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="number" name="number" placeholder="Telephone - 7 digits only" required>
+            </section>
+
+            <section>
+                <h1>Time</h1>
+                <input type="datetime-local">
+            </section>
+            <section>
+                <textarea placeholder="necessary additional information"></textarea>
+            </section>
+
+            <button type="submit" class="contrast">Senda</button>
+        </fieldset>
+</div>
+<footer>
+    <aside class="grid3">
+        <div>
+        <ul id="KK">
+            <li><img src="logo/icons8-instagram-96.png" alt="mynd"><a href="https://www.instagram.com/">Instaram</a></li>
+            <li><img src="logo/icons8-facebook-96.png" alt="mynd"><a href="https://www.facebook.com/">Facebook</a></li>
+            <li><img src="logo/icons8-тик-так-96.png" alt="mynd"><a href="https://www.tiktok.com/">TikTok</a></li>
+            <li><h1>Gmail:</h1><img src="logo/icons8-gmail-96.png" alt="mynd"><a href="https://mail.google.com/">gmail@gmail.com</a></li>
+            <li><h1>Nomer Tel:3541488</h1> <img src="logo/icons8-телефонный-звонок-96.png" alt="mynd"></li>
+        </ul>
+        </div>
+        <div>
+         <section>
+                <ul>
+                <li><a href="#.pdf">PDF Document</a></li>
+                <li><a href="#.doc">Word Document</a></li>
+                <li><a href="#.jpg">Image File</a></li>
+                <li><a href="#.mp3">Audio File</a></li>
+                <li><a href="#.mp4">Video File</a></li>
+                </ul>   
+         </section>
+         </div>
+         <div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27922.19469707171!2d-21.97418349664701!3d64.06204133310561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d60c5633041eb9%3A0x9a8a953bcca69119!2zRmrDtnJ1a3LDoWlu!5e0!3m2!1sru!2sis!4v1778772620339!5m2!1sru!2sis" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+         </div>
+    </aside>
+       <h1>@Mykola Kovtun</h1>
+
+</footer>
+
+<button id="topBtn">↑</button>
+</body>
+
+
+<script>
+/* ================= MODAL LOGIN ================= */
+const modal = document.getElementById("loginModal");
+const openBtns = document.querySelectorAll(".openModal");
+const closeBtn = document.querySelector(".close");
+
+/* OPEN MODAL */
+openBtns.forEach(btn => {
+    btn.onclick = () => {
+        modal.style.display = "flex";
+    };
+});
+
+/* CLOSE MODAL */
+if (closeBtn) {
+    closeBtn.onclick = () => {
+        modal.style.display = "none";
+    };
+}
+
+/* CLOSE BY BACKGROUND CLICK */
+window.onclick = function (e) {
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+};
+
+
+/* ================= THEME TOGGLE ================= */
+const themeToggle = document.getElementById("themeToggle");
+
+/* load saved theme */
+if (localStorage.getItem("theme") === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeToggle.innerHTML = "☀️";
+}
+
+/* toggle theme */
+themeToggle.onclick = function () {
+    if (document.documentElement.getAttribute("data-theme") === "dark") {
+
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("theme", "light");
+        themeToggle.innerHTML = "🌙";
+
+    } else {
+
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("theme", "dark");
+        themeToggle.innerHTML = "☀️";
+    }
+};
+
+
+/* ================= IMAGE SLIDER ================= */
+let images = [
+    "photo/38504387_2119297098337573_5587543605016264704_n.jpg",
+    "photo/bd6198a7c5f34c54a372207bed60852f.webp",
+    "photo/Iceland_Viking_restaurant_roai8_1200x800_06.jpg",
+    "photo/510441173_3927638064163054_4406875516807108552_n.jpg",
+    "photo/948944630528edd35fc0180b393948ff.jpg"
+];
+
+let index = 0;
+
+window.changeSlide = function (step) {
+    index += step;
+
+    if (index < 0) index = images.length - 1;
+    if (index >= images.length) index = 0;
+
+    document.getElementById("slide").src = images[index];
+};
+
+
+/* ================= BACK TO TOP ================= */
+const topBtn = document.getElementById("topBtn");
+
+if (topBtn) {
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            topBtn.style.display = "block";
+        } else {
+            topBtn.style.display = "none";
+        }
+    });
+
+    topBtn.onclick = () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+}
+
+
+/* ================= BURGER MENU ================= */
+const burgerBtn = document.getElementById("burgerBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+const closeMenu = document.querySelector(".close-menu");
+
+/* open menu */
+if (burgerBtn) {
+    burgerBtn.onclick = () => {
+        mobileMenu.classList.add("active");
+    };
+}
+
+/* close menu */
+if (closeMenu) {
+    closeMenu.onclick = () => {
+        mobileMenu.classList.remove("active");
+    };
+}
+
+/* close on link click */
+document.querySelectorAll(".mobile-menu a").forEach(a => {
+    a.onclick = () => {
+        mobileMenu.classList.remove("active");
+    };
+});     
+
+
+
+const themeButtons = document.querySelectorAll("#themeToggle");
+
+themeButtons.forEach(btn => {
+    btn.onclick = function () {
+
+        if (document.documentElement.getAttribute("data-theme") === "dark") {
+
+            document.documentElement.removeAttribute("data-theme");
+            localStorage.setItem("theme", "light");
+
+            themeButtons.forEach(b => b.innerHTML = "🌙");
+
+        } else {
+
+            document.documentElement.setAttribute("data-theme", "dark");
+            localStorage.setItem("theme", "dark");
+
+            themeButtons.forEach(b => b.innerHTML = "☀️");
+        }
+    };
+});
+
+</script>
+</html>

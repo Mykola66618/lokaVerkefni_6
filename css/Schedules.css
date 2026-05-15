@@ -1,0 +1,82 @@
+.schedule{
+    padding: 20px;
+}
+.schedule h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--pico-color-jade-50);
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--pico-color-jade-850) !important;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.20);
+    
+}
+
+/* HEADER */
+thead th {
+    background: var(--pico-color-jade-850) !important;
+    color: var(--pico-color-jade-50) !important;
+    padding: 22px;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* HEADER */
+thead {
+    background: var(--pico-color-jade-50) !important;
+}
+
+/* BODY */
+tbody tr {
+    transition: 0.3s ease;
+}
+
+tbody td {
+    padding: 22px;
+    font-size: 18px;
+    color: var(--pico-color-jade-50) !important;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+/* HOVER */
+tbody tr:hover {
+    background: rgba(0, 0, 0, 0.199) !important;
+    transform: scale(1.01);
+}
+
+
+
+table,
+thead,
+tbody,
+tfoot,
+tr,
+td,
+th {
+    border-color: rgba(0,0,0,0.08);
+}
+
+/* АНИМАЦИЯ */
+@keyframes fadeTable {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

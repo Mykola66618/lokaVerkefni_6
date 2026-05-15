@@ -1,0 +1,40 @@
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;        /* фиксированная высота */
+    object-fit: cover;    /* обрезает лишнее, но сохраняет пропорции */
+    border-radius: 10px;
+    display: block;
+}
+/* кнопки */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.prev:hover, .next:hover {
+    background: rgba(0,0,0,0.8);
+}

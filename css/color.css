@@ -1,0 +1,75 @@
+[data-theme="light"],
+:root:not([data-theme="dark"]) {
+  --pico-color-jade-950: #04140c;
+  --pico-color-jade-900: #052014;
+  --pico-color-jade-850: #042c1b;
+  --pico-color-jade-800: #033823;
+  --pico-color-jade-750: #00452b;
+  --pico-color-jade-700: #015234;
+  --pico-color-jade-650: #005f3d;
+  --pico-color-jade-600: #006d46;
+  --pico-color-jade-550: #007a50;
+  --pico-color-jade-500: #00895a;
+  --pico-color-jade-450: #029764;
+  --pico-color-jade-400: #00a66e;
+  --pico-color-jade-350: #00b478;
+  --pico-color-jade-300: #00c482;
+  --pico-color-jade-250: #00cc88;
+  --pico-color-jade-200: #21e299;
+  --pico-color-jade-150: #39f1a6;
+  --pico-color-jade-100: #70fcba;
+  --pico-color-jade-50: #cbfce1;
+
+  --pico-color-jade: #007a50;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --pico-color-jade-950: #cbfce1;
+    --pico-color-jade-900: #cbfce1;
+    --pico-color-jade-850: #70fcba;
+    --pico-color-jade-800: #39f1a6;
+    --pico-color-jade-750: #21e299;
+    --pico-color-jade-700: #00cc88;
+    --pico-color-jade-650: #00c482;
+    --pico-color-jade-600: #00b478;
+    --pico-color-jade-550: #00a66e;
+    --pico-color-jade-500: #029764;
+    --pico-color-jade-450: #00895a;
+    --pico-color-jade-400: #007a50;
+    --pico-color-jade-350: #006d46;
+    --pico-color-jade-300: #005f3d;
+    --pico-color-jade-250: #015234;
+    --pico-color-jade-200: #00452b;
+    --pico-color-jade-150: #033823;
+    --pico-color-jade-100: #042c1b;
+    --pico-color-jade-50: #052014;
+
+    --pico-color-jade: #00a66e;
+  }
+}
+
+
+#themeToggle {
+    border: none;
+    background: var(--pico-color-jade-700);
+
+    color: white;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    transition: 0.3s ease;
+}
+
+/* hover */
+#themeToggle:hover {
+    transform: scale(1.1);
+    background: var(--pico-color-jade-500);
+}

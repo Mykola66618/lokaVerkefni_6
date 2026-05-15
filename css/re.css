@@ -1,0 +1,71 @@
+.rezirvacion {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.rezirvacion fieldset h1 {
+    color:var(--pico-color-jade-50);;
+}
+/* сама карточка формы */
+.rezirvacion fieldset {
+    width: 100%; /* 👈 размер формы */
+    background: var(--pico-color-jade-850);
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* секции */
+.rezirvacion section {
+    margin-bottom: 12px;
+}
+
+/* инпуты */
+.rezirvacion input,
+.rezirvacion select,
+.rezirvacion textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.2);
+    outline: none;
+    margin-top: 5px;
+    transition: 0.3s ease;
+    background: white;
+    color: black;
+}
+
+/* focus эффект */
+.rezirvacion input:focus,
+.rezirvacion select:focus,
+.rezirvacion textarea:focus {
+    border-color: var(--pico-color-jade-900);
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* заголовки */
+.rezirvacion h1 {
+    font-size: 18px;
+    margin: 8px 0;
+    color: var(--pico-color-jade-900);
+}
+
+/* кнопка */
+.rezirvacion button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--pico-color-jade-100);
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.rezirvacion button:hover {
+    transform: scale(1.03);
+    background: #000000e8;
+}

@@ -1,0 +1,17 @@
+body {
+    font-family: "Grenze Gotisch", serif;
+    background-color: var(--pico-color-jade-950);
+    
+}
+
+h1 {
+    font-family: "Grenze Gotisch", serif;
+    font-weight: 700;
+}
+
+th{
+    font-family: "Grenze Gotisch", serif;
+}
+td{
+    font-family: "Grenze Gotisch", serif;
+}

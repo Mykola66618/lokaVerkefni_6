@@ -1,0 +1,45 @@
+.navigacija {
+    position: relative;
+    width: 100%;
+}
+
+/* картинка */
+.navigacija img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.kvikun {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.329);
+    color: white;
+
+    overflow: hidden;
+    white-space: nowrap;
+
+    padding: 10px 0;
+}
+
+/* анимация текста */
+.kvikun span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 12s linear infinite;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}

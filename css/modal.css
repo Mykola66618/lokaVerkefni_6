@@ -1,0 +1,281 @@
+
+/* ================= LOGIN BUTTON ================= */
+#openModal {
+    border: none;
+
+    background: var(--pico-color-jade-700);
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+#openModal:hover {
+    background: var(--pico-color-jade-500);
+    transform: scale(1.05);
+}
+
+/* ================= MODAL ================= */
+.modal {
+    display: none;
+
+    position: fixed;
+    z-index: 1000;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.modal-content {
+    width: 400px;
+    max-width: 90%;
+
+    background: var(--pico-color-jade-100);
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    animation: popup 0.3s ease;
+}
+
+/* CLOSE */
+.close {
+    float: right;
+    font-size: 30px;
+    cursor: pointer;
+    color: black;
+}
+
+/* TITLE */
+.modal-content h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+/* INPUTS */
+.modal-content input {
+    width: 100%;
+
+    margin-bottom: 15px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: white;
+    color: black;
+}
+
+/* LOGIN BTN */
+.login-btn {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--pico-color-jade-900);
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    transform: scale(1.03);
+    background: var(--pico-color-jade-700);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ================= DARK MODE MODAL ================= */
+[data-theme="dark"] .modal-content {
+    background: #052014;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+[data-theme="dark"] .modal-content input {
+    background: #04140c;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+[data-theme="dark"] .modal-content h1 {
+    color: white;
+}
+
+[data-theme="dark"] .close {
+    color: white;
+}
+
+/* ================= BURGER ================= */
+#burgerBtn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+
+    z-index: 100000;
+
+    display: none;
+
+    border: none;
+
+    background: var(--pico-color-jade-700);
+    color: white;
+
+    padding: 10px 14px;
+    border-radius: 10px;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+/* ================= MOBILE MENU ================= */
+.mobile-menu {
+    position: fixed;
+
+    top: 80px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    padding: 20px;
+
+    background: var(--pico-color-jade-100);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+
+    z-index: 9999;
+
+    opacity: 0;
+    transform: translateY(-15px);
+    pointer-events: none;
+
+    transition: 0.25s ease;
+}
+
+/* ACTIVE */
+.mobile-menu.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* LINKS + BUTTONS */
+.mobile-menu a,
+.mobile-menu button {
+    text-decoration: none;
+
+    color: inherit;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+}
+
+/* CLOSE BTN */
+.close-menu {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    font-size: 26px;
+    cursor: pointer;
+
+    background: none;
+    border: none;
+}
+
+/* ================= MOBILE ONLY ================= */
+@media (max-width: 900px) {
+    #burgerBtn {
+        display: block;
+    }
+
+    nav.menu {
+        display: none;
+    }
+}
+
+/* ================= DARK MODE MENU ================= */
+[data-theme="dark"] .mobile-menu {
+    background: #04140c;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+[data-theme="dark"] .mobile-menu a,
+[data-theme="dark"] .mobile-menu button {
+    color: white;
+}
+
+[data-theme="dark"] .mobile-menu a:hover,
+[data-theme="dark"] .mobile-menu button:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+/* ================= THEME BUTTON (NO BACKGROUND) ================= */
+#themeToggle {
+    background: none;
+    border: none;
+
+    color: inherit;
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+#themeToggle:hover {
+    background: rgba(0,0,0,0.05);
+}
+
+[data-theme="dark"] #themeToggle:hover {
+    background: rgba(255,255,255,0.08);
+}

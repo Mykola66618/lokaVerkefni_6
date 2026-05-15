@@ -1,0 +1,73 @@
+/* контейнер картинки */
+.navigacija {
+    position: relative;
+}
+
+/* картинка */
+.navigacija img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+/* меню поверх картинки */
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.173); /* полупрозрачный фон */
+    backdrop-filter: blur(10px); /* красивое размытие */
+}
+
+/* UL */
+.menu ul {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* LI */
+.menu li {
+    flex: 1;
+    text-align: center;
+}
+
+/* ссылки */
+.menu a {
+    display: block;
+    padding: 20px 0;
+
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* hover */
+.menu a:hover {
+    background: rgba(0, 0, 0, 0.089);
+}
+
+/* logo */
+.logo {
+    flex: 0 0 auto;
+    padding: 5px 20px;
+}
+
+/* картинка лого */
+.logo img {
+    width: 50px;
+    height: auto;
+
+    object-fit: contain;
+}

@@ -1,0 +1,115 @@
+/* FOOTER */
+footer {
+    background: var(--pico-color-jade-100);
+    padding: 30px;
+    margin-top: 40px;
+}
+
+/* GRID */
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* LIST */
+footer aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ITEMS */
+footer aside ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 15px;
+    padding: 12px;
+
+    background: white;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+/* HOVER */
+footer aside ul li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgb(1, 109, 17);
+}
+
+/* ICONS */
+footer aside ul li img {
+    width: 22px;
+    height: 22px;
+}
+
+/* LINKS */
+footer aside ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+/* LINK HOVER */
+footer aside ul li a:hover {
+    color: var(--pico-color-jade-500);
+}
+
+/* FILE ICON LINKS */
+a[href$=".pdf"],
+a[href$=".doc"],
+a[href$=".jpg"],
+a[href$=".mp3"],
+a[href$=".mp4"] {
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: left center;
+    padding-left: 30px;
+}
+
+/* PDF */
+a[href$=".pdf"] {
+    background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/29841/pdf.png");
+}
+
+/* DOC */
+a[href$=".doc"] {
+    background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/29841/doc.png");
+}
+
+/* IMAGE */
+a[href$=".jpg"] {
+    background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/29841/image.png");
+}
+
+/* AUDIO */
+a[href$=".mp3"] {
+    background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/29841/audio.png");
+}
+
+/* VIDEO */
+a[href$=".mp4"] {
+    background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/29841/video.png");
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* FOOTER TITLE */
+footer h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: black;
+    font-size: 22px;
+}
+

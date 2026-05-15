@@ -1,0 +1,90 @@
+/* =========================
+   PHONE
+========================= */
+@media (max-width: 768px) {
+
+    /* HEADER MENU */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    /* MAIN GRID */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* BEST MENU */
+    .Best {
+        grid-template-columns: 3fr;
+    }
+
+    /* FOOTER */
+    .grid3 {
+        grid-template-columns: 1fr;
+    }
+
+    /* TABLE */
+    table {
+        font-size: 14px;
+    }
+
+    thead th,
+    tbody td,
+    tfoot th {
+        padding: 12px;
+    }
+
+    /* FORM */
+    .rezirvacion fieldset {
+        width: 100%;
+    }
+
+    /* IMAGES */
+    .card img {
+        height: 250px;
+    }
+
+    /* TITLES */
+    h1 {
+        font-size: 28px;
+    }
+
+    /* MAP */
+    iframe {
+        height: 250px;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    /* MAIN */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* BEST */
+    .Best {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    /* FOOTER */
+    .grid3 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* IMAGES */
+    .card img {
+        height: 350px;
+    }
+
+    /* FORM */
+    .rezirvacion fieldset {
+        width: 80%;
+    }
+}
+
